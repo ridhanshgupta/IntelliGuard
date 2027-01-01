@@ -1,0 +1,804 @@
+[
+  {
+    "key": "true_positive_fraud",
+    "title": "True Positive \u2014 Detected Fraud Transaction",
+    "test_index": 15659,
+    "actual_label": 1,
+    "figure_name": "03_shap_individual_fraud_tp.png",
+    "explanation": {
+      "model_run_id": "rf_class_weight",
+      "model_family": "Random Forest",
+      "predicted_probability": 0.999972,
+      "threshold": 0.369763,
+      "predicted_label": 1,
+      "is_fraud": true,
+      "base_value": 0.5,
+      "shap_sum": 0.499972,
+      "base_plus_shap_sum": 0.999972,
+      "additivity_abs_error": 0.0,
+      "top_features": [
+        {
+          "feature": "V14",
+          "preprocessed_value": -13.694873,
+          "shap_value": 0.104645,
+          "abs_shap_value": 0.104645,
+          "direction": "increases_fraud_risk",
+          "rank": 1
+        },
+        {
+          "feature": "V12",
+          "preprocessed_value": -13.06424,
+          "shap_value": 0.096272,
+          "abs_shap_value": 0.096272,
+          "direction": "increases_fraud_risk",
+          "rank": 2
+        },
+        {
+          "feature": "V17",
+          "preprocessed_value": -20.583593,
+          "shap_value": 0.081663,
+          "abs_shap_value": 0.081663,
+          "direction": "increases_fraud_risk",
+          "rank": 3
+        },
+        {
+          "feature": "V10",
+          "preprocessed_value": -12.805683,
+          "shap_value": 0.078984,
+          "abs_shap_value": 0.078984,
+          "direction": "increases_fraud_risk",
+          "rank": 4
+        },
+        {
+          "feature": "V4",
+          "preprocessed_value": 8.925115,
+          "shap_value": 0.055761,
+          "abs_shap_value": 0.055761,
+          "direction": "increases_fraud_risk",
+          "rank": 5
+        },
+        {
+          "feature": "V11",
+          "preprocessed_value": 6.786058,
+          "shap_value": 0.04752,
+          "abs_shap_value": 0.04752,
+          "direction": "increases_fraud_risk",
+          "rank": 6
+        },
+        {
+          "feature": "V3",
+          "preprocessed_value": -13.271718,
+          "shap_value": 0.03999,
+          "abs_shap_value": 0.03999,
+          "direction": "increases_fraud_risk",
+          "rank": 7
+        },
+        {
+          "feature": "V16",
+          "preprocessed_value": -10.954286,
+          "shap_value": 0.034685,
+          "abs_shap_value": 0.034685,
+          "direction": "increases_fraud_risk",
+          "rank": 8
+        },
+        {
+          "feature": "V8",
+          "preprocessed_value": 6.706846,
+          "shap_value": -0.013214,
+          "abs_shap_value": 0.013214,
+          "direction": "decreases_fraud_risk",
+          "rank": 9
+        },
+        {
+          "feature": "V7",
+          "preprocessed_value": -12.703253,
+          "shap_value": 0.013197,
+          "abs_shap_value": 0.013197,
+          "direction": "increases_fraud_risk",
+          "rank": 10
+        },
+        {
+          "feature": "V2",
+          "preprocessed_value": 6.302385,
+          "shap_value": 0.010087,
+          "abs_shap_value": 0.010087,
+          "direction": "increases_fraud_risk",
+          "rank": 11
+        },
+        {
+          "feature": "V24",
+          "preprocessed_value": 0.478279,
+          "shap_value": -0.009834,
+          "abs_shap_value": 0.009834,
+          "direction": "decreases_fraud_risk",
+          "rank": 12
+        }
+      ],
+      "top_positive_contributors": [
+        {
+          "feature": "V14",
+          "preprocessed_value": -13.694873,
+          "shap_value": 0.104645,
+          "abs_shap_value": 0.104645,
+          "direction": "increases_fraud_risk",
+          "rank": 1
+        },
+        {
+          "feature": "V12",
+          "preprocessed_value": -13.06424,
+          "shap_value": 0.096272,
+          "abs_shap_value": 0.096272,
+          "direction": "increases_fraud_risk",
+          "rank": 2
+        },
+        {
+          "feature": "V17",
+          "preprocessed_value": -20.583593,
+          "shap_value": 0.081663,
+          "abs_shap_value": 0.081663,
+          "direction": "increases_fraud_risk",
+          "rank": 3
+        },
+        {
+          "feature": "V10",
+          "preprocessed_value": -12.805683,
+          "shap_value": 0.078984,
+          "abs_shap_value": 0.078984,
+          "direction": "increases_fraud_risk",
+          "rank": 4
+        },
+        {
+          "feature": "V4",
+          "preprocessed_value": 8.925115,
+          "shap_value": 0.055761,
+          "abs_shap_value": 0.055761,
+          "direction": "increases_fraud_risk",
+          "rank": 5
+        },
+        {
+          "feature": "V11",
+          "preprocessed_value": 6.786058,
+          "shap_value": 0.04752,
+          "abs_shap_value": 0.04752,
+          "direction": "increases_fraud_risk",
+          "rank": 6
+        },
+        {
+          "feature": "V3",
+          "preprocessed_value": -13.271718,
+          "shap_value": 0.03999,
+          "abs_shap_value": 0.03999,
+          "direction": "increases_fraud_risk",
+          "rank": 7
+        },
+        {
+          "feature": "V16",
+          "preprocessed_value": -10.954286,
+          "shap_value": 0.034685,
+          "abs_shap_value": 0.034685,
+          "direction": "increases_fraud_risk",
+          "rank": 8
+        },
+        {
+          "feature": "V7",
+          "preprocessed_value": -12.703253,
+          "shap_value": 0.013197,
+          "abs_shap_value": 0.013197,
+          "direction": "increases_fraud_risk",
+          "rank": 10
+        },
+        {
+          "feature": "V2",
+          "preprocessed_value": 6.302385,
+          "shap_value": 0.010087,
+          "abs_shap_value": 0.010087,
+          "direction": "increases_fraud_risk",
+          "rank": 11
+        },
+        {
+          "feature": "V9",
+          "preprocessed_value": -7.078424,
+          "shap_value": 0.005594,
+          "abs_shap_value": 0.005594,
+          "direction": "increases_fraud_risk",
+          "rank": 16
+        },
+        {
+          "feature": "V18",
+          "preprocessed_value": -7.517262,
+          "shap_value": 0.005586,
+          "abs_shap_value": 0.005586,
+          "direction": "increases_fraud_risk",
+          "rank": 17
+        }
+      ],
+      "top_negative_contributors": [
+        {
+          "feature": "V8",
+          "preprocessed_value": 6.706846,
+          "shap_value": -0.013214,
+          "abs_shap_value": 0.013214,
+          "direction": "decreases_fraud_risk",
+          "rank": 9
+        },
+        {
+          "feature": "V24",
+          "preprocessed_value": 0.478279,
+          "shap_value": -0.009834,
+          "abs_shap_value": 0.009834,
+          "direction": "decreases_fraud_risk",
+          "rank": 12
+        },
+        {
+          "feature": "V15",
+          "preprocessed_value": 0.951479,
+          "shap_value": -0.00738,
+          "abs_shap_value": 0.00738,
+          "direction": "decreases_fraud_risk",
+          "rank": 13
+        },
+        {
+          "feature": "V28",
+          "preprocessed_value": -0.485552,
+          "shap_value": -0.006989,
+          "abs_shap_value": 0.006989,
+          "direction": "decreases_fraud_risk",
+          "rank": 14
+        },
+        {
+          "feature": "V13",
+          "preprocessed_value": 1.179525,
+          "shap_value": -0.00676,
+          "abs_shap_value": 0.00676,
+          "direction": "decreases_fraud_risk",
+          "rank": 15
+        },
+        {
+          "feature": "V23",
+          "preprocessed_value": 0.042805,
+          "shap_value": -0.004291,
+          "abs_shap_value": 0.004291,
+          "direction": "decreases_fraud_risk",
+          "rank": 18
+        },
+        {
+          "feature": "Time_scaled",
+          "preprocessed_value": -0.512582,
+          "shap_value": -0.003785,
+          "abs_shap_value": 0.003785,
+          "direction": "decreases_fraud_risk",
+          "rank": 20
+        },
+        {
+          "feature": "V27",
+          "preprocessed_value": 0.163504,
+          "shap_value": -0.003674,
+          "abs_shap_value": 0.003674,
+          "direction": "decreases_fraud_risk",
+          "rank": 21
+        },
+        {
+          "feature": "Amount_log_scaled",
+          "preprocessed_value": 0.666761,
+          "shap_value": -0.003672,
+          "abs_shap_value": 0.003672,
+          "direction": "decreases_fraud_risk",
+          "rank": 22
+        },
+        {
+          "feature": "V20",
+          "preprocessed_value": -0.247648,
+          "shap_value": -0.003565,
+          "abs_shap_value": 0.003565,
+          "direction": "decreases_fraud_risk",
+          "rank": 23
+        },
+        {
+          "feature": "V1",
+          "preprocessed_value": -10.281784,
+          "shap_value": -0.00356,
+          "abs_shap_value": 0.00356,
+          "direction": "decreases_fraud_risk",
+          "rank": 24
+        },
+        {
+          "feature": "V26",
+          "preprocessed_value": 0.329901,
+          "shap_value": -0.003107,
+          "abs_shap_value": 0.003107,
+          "direction": "decreases_fraud_risk",
+          "rank": 25
+        }
+      ]
+    }
+  },
+  {
+    "key": "true_negative_legit",
+    "title": "True Negative \u2014 Legitimate Transaction",
+    "test_index": 1,
+    "actual_label": 0,
+    "figure_name": "04_shap_individual_legit_tn.png",
+    "explanation": {
+      "model_run_id": "rf_class_weight",
+      "model_family": "Random Forest",
+      "predicted_probability": 0.0,
+      "threshold": 0.369763,
+      "predicted_label": 0,
+      "is_fraud": false,
+      "base_value": 0.5,
+      "shap_sum": -0.5,
+      "base_plus_shap_sum": -0.0,
+      "additivity_abs_error": 0.0,
+      "top_features": [
+        {
+          "feature": "V12",
+          "preprocessed_value": 0.418464,
+          "shap_value": -0.096185,
+          "abs_shap_value": 0.096185,
+          "direction": "decreases_fraud_risk",
+          "rank": 1
+        },
+        {
+          "feature": "V14",
+          "preprocessed_value": 0.791241,
+          "shap_value": -0.089003,
+          "abs_shap_value": 0.089003,
+          "direction": "decreases_fraud_risk",
+          "rank": 2
+        },
+        {
+          "feature": "V3",
+          "preprocessed_value": -0.03891,
+          "shap_value": -0.068016,
+          "abs_shap_value": 0.068016,
+          "direction": "decreases_fraud_risk",
+          "rank": 3
+        },
+        {
+          "feature": "V10",
+          "preprocessed_value": 0.204088,
+          "shap_value": -0.047709,
+          "abs_shap_value": 0.047709,
+          "direction": "decreases_fraud_risk",
+          "rank": 4
+        },
+        {
+          "feature": "V17",
+          "preprocessed_value": -0.690418,
+          "shap_value": -0.033706,
+          "abs_shap_value": 0.033706,
+          "direction": "decreases_fraud_risk",
+          "rank": 5
+        },
+        {
+          "feature": "V4",
+          "preprocessed_value": 0.943108,
+          "shap_value": -0.032909,
+          "abs_shap_value": 0.032909,
+          "direction": "decreases_fraud_risk",
+          "rank": 6
+        },
+        {
+          "feature": "V16",
+          "preprocessed_value": 0.246663,
+          "shap_value": -0.019818,
+          "abs_shap_value": 0.019818,
+          "direction": "decreases_fraud_risk",
+          "rank": 7
+        },
+        {
+          "feature": "V11",
+          "preprocessed_value": 0.902336,
+          "shap_value": -0.013331,
+          "abs_shap_value": 0.013331,
+          "direction": "decreases_fraud_risk",
+          "rank": 8
+        },
+        {
+          "feature": "V7",
+          "preprocessed_value": 0.245717,
+          "shap_value": -0.011912,
+          "abs_shap_value": 0.011912,
+          "direction": "decreases_fraud_risk",
+          "rank": 9
+        },
+        {
+          "feature": "V2",
+          "preprocessed_value": 0.265538,
+          "shap_value": -0.009731,
+          "abs_shap_value": 0.009731,
+          "direction": "decreases_fraud_risk",
+          "rank": 10
+        },
+        {
+          "feature": "V5",
+          "preprocessed_value": 0.014105,
+          "shap_value": -0.006522,
+          "abs_shap_value": 0.006522,
+          "direction": "decreases_fraud_risk",
+          "rank": 11
+        },
+        {
+          "feature": "V21",
+          "preprocessed_value": 0.002199,
+          "shap_value": -0.00525,
+          "abs_shap_value": 0.00525,
+          "direction": "decreases_fraud_risk",
+          "rank": 12
+        }
+      ],
+      "top_positive_contributors": [],
+      "top_negative_contributors": [
+        {
+          "feature": "V12",
+          "preprocessed_value": 0.418464,
+          "shap_value": -0.096185,
+          "abs_shap_value": 0.096185,
+          "direction": "decreases_fraud_risk",
+          "rank": 1
+        },
+        {
+          "feature": "V14",
+          "preprocessed_value": 0.791241,
+          "shap_value": -0.089003,
+          "abs_shap_value": 0.089003,
+          "direction": "decreases_fraud_risk",
+          "rank": 2
+        },
+        {
+          "feature": "V3",
+          "preprocessed_value": -0.03891,
+          "shap_value": -0.068016,
+          "abs_shap_value": 0.068016,
+          "direction": "decreases_fraud_risk",
+          "rank": 3
+        },
+        {
+          "feature": "V10",
+          "preprocessed_value": 0.204088,
+          "shap_value": -0.047709,
+          "abs_shap_value": 0.047709,
+          "direction": "decreases_fraud_risk",
+          "rank": 4
+        },
+        {
+          "feature": "V17",
+          "preprocessed_value": -0.690418,
+          "shap_value": -0.033706,
+          "abs_shap_value": 0.033706,
+          "direction": "decreases_fraud_risk",
+          "rank": 5
+        },
+        {
+          "feature": "V4",
+          "preprocessed_value": 0.943108,
+          "shap_value": -0.032909,
+          "abs_shap_value": 0.032909,
+          "direction": "decreases_fraud_risk",
+          "rank": 6
+        },
+        {
+          "feature": "V16",
+          "preprocessed_value": 0.246663,
+          "shap_value": -0.019818,
+          "abs_shap_value": 0.019818,
+          "direction": "decreases_fraud_risk",
+          "rank": 7
+        },
+        {
+          "feature": "V11",
+          "preprocessed_value": 0.902336,
+          "shap_value": -0.013331,
+          "abs_shap_value": 0.013331,
+          "direction": "decreases_fraud_risk",
+          "rank": 8
+        },
+        {
+          "feature": "V7",
+          "preprocessed_value": 0.245717,
+          "shap_value": -0.011912,
+          "abs_shap_value": 0.011912,
+          "direction": "decreases_fraud_risk",
+          "rank": 9
+        },
+        {
+          "feature": "V2",
+          "preprocessed_value": 0.265538,
+          "shap_value": -0.009731,
+          "abs_shap_value": 0.009731,
+          "direction": "decreases_fraud_risk",
+          "rank": 10
+        },
+        {
+          "feature": "V5",
+          "preprocessed_value": 0.014105,
+          "shap_value": -0.006522,
+          "abs_shap_value": 0.006522,
+          "direction": "decreases_fraud_risk",
+          "rank": 11
+        },
+        {
+          "feature": "V21",
+          "preprocessed_value": 0.002199,
+          "shap_value": -0.00525,
+          "abs_shap_value": 0.00525,
+          "direction": "decreases_fraud_risk",
+          "rank": 12
+        }
+      ]
+    }
+  },
+  {
+    "key": "false_negative_missed_fraud",
+    "title": "False Negative \u2014 Borderline Missed Fraud Transaction",
+    "test_index": 18543,
+    "actual_label": 1,
+    "figure_name": "05_shap_individual_missed_fraud_fn.png",
+    "explanation": {
+      "model_run_id": "rf_class_weight",
+      "model_family": "Random Forest",
+      "predicted_probability": 0.229454,
+      "threshold": 0.369763,
+      "predicted_label": 0,
+      "is_fraud": false,
+      "base_value": 0.5,
+      "shap_sum": -0.270546,
+      "base_plus_shap_sum": 0.229454,
+      "additivity_abs_error": 0.0,
+      "top_features": [
+        {
+          "feature": "V3",
+          "preprocessed_value": -0.359745,
+          "shap_value": -0.112808,
+          "abs_shap_value": 0.112808,
+          "direction": "decreases_fraud_risk",
+          "rank": 1
+        },
+        {
+          "feature": "V14",
+          "preprocessed_value": -1.470102,
+          "shap_value": -0.084281,
+          "abs_shap_value": 0.084281,
+          "direction": "decreases_fraud_risk",
+          "rank": 2
+        },
+        {
+          "feature": "Time_scaled",
+          "preprocessed_value": -0.944729,
+          "shap_value": -0.080258,
+          "abs_shap_value": 0.080258,
+          "direction": "decreases_fraud_risk",
+          "rank": 3
+        },
+        {
+          "feature": "V17",
+          "preprocessed_value": -4.781831,
+          "shap_value": 0.077167,
+          "abs_shap_value": 0.077167,
+          "direction": "increases_fraud_risk",
+          "rank": 4
+        },
+        {
+          "feature": "V12",
+          "preprocessed_value": -6.560124,
+          "shap_value": 0.075291,
+          "abs_shap_value": 0.075291,
+          "direction": "increases_fraud_risk",
+          "rank": 5
+        },
+        {
+          "feature": "V4",
+          "preprocessed_value": 2.330243,
+          "shap_value": 0.051717,
+          "abs_shap_value": 0.051717,
+          "direction": "increases_fraud_risk",
+          "rank": 6
+        },
+        {
+          "feature": "V10",
+          "preprocessed_value": -1.525412,
+          "shap_value": -0.04643,
+          "abs_shap_value": 0.04643,
+          "direction": "decreases_fraud_risk",
+          "rank": 7
+        },
+        {
+          "feature": "V7",
+          "preprocessed_value": 0.56232,
+          "shap_value": -0.03527,
+          "abs_shap_value": 0.03527,
+          "direction": "decreases_fraud_risk",
+          "rank": 8
+        },
+        {
+          "feature": "V19",
+          "preprocessed_value": -1.334441,
+          "shap_value": -0.024163,
+          "abs_shap_value": 0.024163,
+          "direction": "decreases_fraud_risk",
+          "rank": 9
+        },
+        {
+          "feature": "V16",
+          "preprocessed_value": -2.282194,
+          "shap_value": 0.021415,
+          "abs_shap_value": 0.021415,
+          "direction": "increases_fraud_risk",
+          "rank": 10
+        },
+        {
+          "feature": "V26",
+          "preprocessed_value": -0.542628,
+          "shap_value": -0.018392,
+          "abs_shap_value": 0.018392,
+          "direction": "decreases_fraud_risk",
+          "rank": 11
+        },
+        {
+          "feature": "V11",
+          "preprocessed_value": 2.032912,
+          "shap_value": 0.015804,
+          "abs_shap_value": 0.015804,
+          "direction": "increases_fraud_risk",
+          "rank": 12
+        }
+      ],
+      "top_positive_contributors": [
+        {
+          "feature": "V17",
+          "preprocessed_value": -4.781831,
+          "shap_value": 0.077167,
+          "abs_shap_value": 0.077167,
+          "direction": "increases_fraud_risk",
+          "rank": 4
+        },
+        {
+          "feature": "V12",
+          "preprocessed_value": -6.560124,
+          "shap_value": 0.075291,
+          "abs_shap_value": 0.075291,
+          "direction": "increases_fraud_risk",
+          "rank": 5
+        },
+        {
+          "feature": "V4",
+          "preprocessed_value": 2.330243,
+          "shap_value": 0.051717,
+          "abs_shap_value": 0.051717,
+          "direction": "increases_fraud_risk",
+          "rank": 6
+        },
+        {
+          "feature": "V16",
+          "preprocessed_value": -2.282194,
+          "shap_value": 0.021415,
+          "abs_shap_value": 0.021415,
+          "direction": "increases_fraud_risk",
+          "rank": 10
+        },
+        {
+          "feature": "V11",
+          "preprocessed_value": 2.032912,
+          "shap_value": 0.015804,
+          "abs_shap_value": 0.015804,
+          "direction": "increases_fraud_risk",
+          "rank": 12
+        },
+        {
+          "feature": "V2",
+          "preprocessed_value": 1.759247,
+          "shap_value": 0.004346,
+          "abs_shap_value": 0.004346,
+          "direction": "increases_fraud_risk",
+          "rank": 26
+        },
+        {
+          "feature": "V18",
+          "preprocessed_value": -2.615665,
+          "shap_value": 0.00249,
+          "abs_shap_value": 0.00249,
+          "direction": "increases_fraud_risk",
+          "rank": 28
+        }
+      ],
+      "top_negative_contributors": [
+        {
+          "feature": "V3",
+          "preprocessed_value": -0.359745,
+          "shap_value": -0.112808,
+          "abs_shap_value": 0.112808,
+          "direction": "decreases_fraud_risk",
+          "rank": 1
+        },
+        {
+          "feature": "V14",
+          "preprocessed_value": -1.470102,
+          "shap_value": -0.084281,
+          "abs_shap_value": 0.084281,
+          "direction": "decreases_fraud_risk",
+          "rank": 2
+        },
+        {
+          "feature": "Time_scaled",
+          "preprocessed_value": -0.944729,
+          "shap_value": -0.080258,
+          "abs_shap_value": 0.080258,
+          "direction": "decreases_fraud_risk",
+          "rank": 3
+        },
+        {
+          "feature": "V10",
+          "preprocessed_value": -1.525412,
+          "shap_value": -0.04643,
+          "abs_shap_value": 0.04643,
+          "direction": "decreases_fraud_risk",
+          "rank": 7
+        },
+        {
+          "feature": "V7",
+          "preprocessed_value": 0.56232,
+          "shap_value": -0.03527,
+          "abs_shap_value": 0.03527,
+          "direction": "decreases_fraud_risk",
+          "rank": 8
+        },
+        {
+          "feature": "V19",
+          "preprocessed_value": -1.334441,
+          "shap_value": -0.024163,
+          "abs_shap_value": 0.024163,
+          "direction": "decreases_fraud_risk",
+          "rank": 9
+        },
+        {
+          "feature": "V26",
+          "preprocessed_value": -0.542628,
+          "shap_value": -0.018392,
+          "abs_shap_value": 0.018392,
+          "direction": "decreases_fraud_risk",
+          "rank": 11
+        },
+        {
+          "feature": "V21",
+          "preprocessed_value": -0.294166,
+          "shap_value": -0.015089,
+          "abs_shap_value": 0.015089,
+          "direction": "decreases_fraud_risk",
+          "rank": 13
+        },
+        {
+          "feature": "V5",
+          "preprocessed_value": -0.821628,
+          "shap_value": -0.014362,
+          "abs_shap_value": 0.014362,
+          "direction": "decreases_fraud_risk",
+          "rank": 14
+        },
+        {
+          "feature": "V22",
+          "preprocessed_value": -0.932391,
+          "shap_value": -0.013877,
+          "abs_shap_value": 0.013877,
+          "direction": "decreases_fraud_risk",
+          "rank": 15
+        },
+        {
+          "feature": "V28",
+          "preprocessed_value": -0.153029,
+          "shap_value": -0.009824,
+          "abs_shap_value": 0.009824,
+          "direction": "decreases_fraud_risk",
+          "rank": 16
+        },
+        {
+          "feature": "V9",
+          "preprocessed_value": -0.238253,
+          "shap_value": -0.008785,
+          "abs_shap_value": 0.008785,
+          "direction": "decreases_fraud_risk",
+          "rank": 17
+        }
+      ]
+    }
+  }
+]
